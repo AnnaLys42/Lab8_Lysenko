@@ -1,0 +1,19 @@
+<?xml version="1.0" encoding="UTF-8" standalone="no"?>
+<conference>
+  <participants>
+    <participant>
+      <serialVersionUID>1</serialVersionUID>
+      <name>Марія Лебенець</name>
+      <email>maria@example.com</email>
+      <affiliation>ХНУ ім. Каразіна</affiliation>
+      <presentationTitle>ШІ в науці</presentationTitle>
+    </participant>
+    <participant>
+      <serialVersionUID>1</serialVersionUID>
+      <name>ANNA</name>
+      <email>aa@gmail.com</email>
+      <affiliation>aa</affiliation>
+      <presentationTitle>aa</presentationTitle>
+    </participant>
+  </participants>
+</conference>
